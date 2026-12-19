@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed
+T01,Normal input,output matches truth table,16 binary combinations checked
+T02,Missing input x,output become x,output become x
+T03,invalid input,output become x,output become x
+,,,
+,,,
+,,,
